@@ -63,3 +63,4 @@ Sends it to the configured email.
 🤝 About
 
 This is a beginner-friendly automation project created to showcase skills in Python, MySQL, and APIs. Open for contributions, improvements, and freelance collaboration.
+contact:aminkhizer377@gmail.com 
